@@ -2,7 +2,7 @@
 
 ## Indexing
 - [x] Add iterator copy API + make sure it works for CTF
-- [ ] Add the notion of TracePosition (super-class of TraceIterator). Basically an immobile iterator:
+- [x] Add the notion of TracePosition ~(super-class of TraceIterator)~. Basically an immobile iterator:
   - Can save the current position of an iterator via TraceIterator.getPosition()
   - Can create a new iterator from a saved position using TracePosition.newIterator()
 - [ ] Add support for CTF indexes
