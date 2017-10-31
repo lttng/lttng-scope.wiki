@@ -3,12 +3,13 @@
 ## Indexing
 - [x] Add iterator copy API + make sure it works for CTF
 - [x] Add the notion of TracePosition ~(super-class of TraceIterator)~. Basically an immobile iterator:
-  - Can save the current position of an iterator via TraceIterator.getPosition()
-  - Can create a new iterator from a saved position using TracePosition.newIterator()
-- [ ] Add support for CTF indexes
-- [ ] Allow/test iterator seeking using the CTF index
-- [ ] Allow trace/collection iterators to move backwards
+  - Can save the current position of an iterator via ~`TraceIterator.getPosition()`~ `TracePosition.of()`
+  - Can create a new iterator from a saved position using `TracePosition.newIterator()`
+- [ ] Add support for loading CTF indexes from disk
+- [x] Allow/test iterator seeking using the CTF index
+- [x] Allow trace iterators to move backwards
   - Default implementation could be to rewind *n* events and read forwards up to the starting point, and keep this cache as the next events the iterator will move through, backwards.
+- [ ] Allow *collection* iterators to move backwards
 - [ ] Add specification in CtfTraceCollection iterator implementation to rewind according to packet borders
   - Among all the possible CTF streams, go to the latest current-packet start time. Use this as the starting point for the next cache block.
 
