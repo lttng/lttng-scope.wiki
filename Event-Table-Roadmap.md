@@ -9,13 +9,13 @@
 - [x] Allow/test iterator seeking using the CTF index
 - [x] Allow trace iterators to move backwards
   - Default implementation could be to rewind *n* events and read forwards up to the starting point, and keep this cache as the next events the iterator will move through, backwards.
-- [ ] Allow *collection* iterators to move backwards
+- [x] Allow *collection* iterators to move backwards
 - [ ] Add specification in CtfTraceCollection iterator implementation to rewind according to packet borders
   - Among all the possible CTF streams, go to the latest current-packet start time. Use this as the starting point for the next cache block.
 
 
 ## Table implementation
-- [ ] Upon timestamp selection, the event table will request up to 50,000 events forwards and 50,000 events backwards using backwards/forwards iterators to populate the current table "page".
+- [x] Upon timestamp selection, the event table will request up to ~50,000~ 25,000 events forwards and ~50,000~ 25,000 (pages of 50,000 total) events backwards using backwards/forwards iterators to populate the current table "page".
 - [ ] Prominent Next/Previous Page buttons can be used to recenter the table on the previous first/last event, by requesting an additional 50,000 events.
 
 
