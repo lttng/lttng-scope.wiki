@@ -15,8 +15,8 @@
 
 
 ## Table implementation
-- [x] Upon timestamp selection, the event table will request up to ~50,000~ 25,000 events forwards and ~50,000~ 25,000 (pages of 50,000 total) events backwards using backwards/forwards iterators to populate the current table "page".
-- [ ] Prominent Next/Previous Page buttons can be used to recenter the table on the previous first/last event, by requesting an additional 50,000 events.
+- [x] Upon timestamp selection, the event table will request up to ~50,000~ 25,000 events forwards and ~50,000~ 25,000  events backwards using backwards/forwards iterators to populate the current table "page".
+- [x] Prominent Next/Previous Page buttons can be used to recenter the table on the previous first/last event, by requesting an additional ~50,000~ 25,000 (we can re-use the "half-page") events.
 
 
 ## Backlog
